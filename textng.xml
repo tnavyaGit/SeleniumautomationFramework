@@ -1,0 +1,9 @@
+<suite name = "LoginSuite">
+   <test name = "logintests"> 
+    <classes>
+
+       <class name = "tests.LoginTestviaPom"></class>
+    </classes>
+
+ </test>
+</suite>
